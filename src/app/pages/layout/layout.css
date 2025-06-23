@@ -1,0 +1,23 @@
+.navbar-custom {
+  background-color: #a8e6a3; /* Light Green */
+}
+
+.role-badge {
+  background-color: white;
+  color: #333;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  margin-right: 8px;
+}
+
+.user-name {
+  font-weight: 500;
+  margin-right: 6px;
+  color: #333;
+}
+
+.dropdown-toggle::after {
+  margin-left: 0.25rem;
+}

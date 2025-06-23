@@ -1,0 +1,31 @@
+.card {
+  border-radius: 12px;
+}
+
+.card .badge {
+  display: inline-block;
+}
+.parking-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px; /* Adjust the gap between cards as needed */
+  justify-content: center; /* Center the cards horizontally */
+  padding: 10px;
+}
+
+.parking-card {
+  width: 120px;
+  height: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.modal-header {
+  background-color: #28a745; /* green */
+  color: #fff;
+}
+
+.modal-header .btn-close {
+  filter: brightness(0) invert(1); /* make close icon white */
+}
